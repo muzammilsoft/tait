@@ -7,6 +7,12 @@
 
 TAIT started as a single-file MiniGPT trainer and is now an open-source modular package. It stays deliberately lightweight: no PyTorch, no TensorFlow, and no large runtime stack.
 
+## 🎯 Guiding Principle
+
+**Make AI development accessible, understandable, and executable on the devices people already own.**
+
+TAIT is built around the belief that meaningful AI experimentation should not require expensive hardware or a heavyweight software stack. By keeping its core lightweight and its learning components explicit, TAIT aims to make model training and experimentation approachable on everyday Android devices and other resource-constrained systems.
+
 ## ✨ Features
 
 - NumPy-only MiniGPT training and inference
